@@ -1,5 +1,6 @@
-// Direccion del backend
-const API_URL = 'http://localhost:3000/api';
+// Direccion del backend. Con Live Server (puerto 5500) esta en el 3000,
+// en AWS el mismo servidor da la pagina y la api
+const API_URL = location.port === '5500' ? 'http://localhost:3000/api' : '/api';
 
 function traerToken() {
   return localStorage.getItem('token');
