@@ -17,11 +17,13 @@ npm run dev
 
 Hay que crear el archivo `.env` copiando `.env.example` y poner una SECRET_KEY.
 
-Despues abrir `index.html` con Live Server. Desde ahi se crea la cuenta, se inicia sesion y se hacen los pedidos en `pedidos.html`.
+Despues abrir `http://localhost:3000`, el backend tambien muestra la pagina. Tambien se puede abrir `frontend/index.html` con Live Server. Desde ahi se crea la cuenta, se inicia sesion y se hacen los pedidos en `pedidos.html`.
 
 Para ver los datos se abre MongoDB Compass, se conecta a `mongodb://127.0.0.1:27017` y en `lions_jlw` estan las colecciones `users` y `pedidos`.
 
 ## Archivos
+
+La pagina esta en la carpeta `frontend/`:
 
 - `index.html`, `estilos.css`, `script.js`: pagina de inicio
 - `registro.html` y `registro.js`: crear cuenta
@@ -53,3 +55,7 @@ Cada usuario solo ve sus propios pedidos.
 ## Postman
 
 En `backend/lions_jlw.postman_collection.json` esta la coleccion. Al hacer el login el token se guarda solo, y al crear un pedido se guarda el id para usarlo en las otras peticiones.
+
+## Despliegue en AWS
+
+Esta en una instancia EC2 (t3.micro, capa gratuita) con Ubuntu. El mismo servidor de Node da la pagina y la api, y la base de datos esta en MongoDB Atlas (plan gratis M0, en AWS). En el servidor el `.env` tiene `PORT=80`, el `MONGO_URI` de Atlas y la `SECRET_KEY`. Se deja corriendo con pm2.
