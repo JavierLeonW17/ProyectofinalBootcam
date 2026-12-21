@@ -5,6 +5,10 @@ Pagina de Lions JLW (estampado y personalizacion) con su backend. El cliente se 
 Frontend: HTML, CSS y JavaScript.
 Backend: Node.js, Express, MongoDB con Mongoose, express-validator, bcrypt y JWT.
 
+Pagina publicada: http://3.144.163.134
+
+Video del proyecto: https://canva.link/wap1r0cxirxskcc
+
 ## Como correrlo
 
 Primero tener MongoDB prendido en `mongodb://127.0.0.1:27017`. La base se llama `lions_jlw`.
@@ -58,4 +62,4 @@ En `backend/lions_jlw.postman_collection.json` esta la coleccion. Al hacer el lo
 
 ## Despliegue en AWS
 
-Esta en una instancia EC2 (t3.micro, capa gratuita) con Ubuntu. El mismo servidor de Node da la pagina y la api, y la base de datos esta en MongoDB Atlas (plan gratis M0, en AWS). En el servidor el `.env` tiene `PORT=80`, el `MONGO_URI` de Atlas y la `SECRET_KEY`. Se deja corriendo con pm2.
+Esta en una instancia EC2 (t3.micro, capa gratuita) con Amazon Linux 2023. El mismo servidor de Node da la pagina y la api, y la base de datos esta en MongoDB Atlas (plan gratis M0, en AWS). En el servidor el `.env` tiene `PORT=80`, el `MONGO_URI` de Atlas y la `SECRET_KEY`. Se deja corriendo con pm2.
